@@ -1,0 +1,18 @@
+# Frontend dependencies and build output
+react-frontend/node_modules/
+react-frontend/dist/
+
+# Backend build output
+springboot-backend/target/
+
+# Local environment and IDE files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+
+# Logs and operating-system files
+*.log
+Thumbs.db
+.DS_Store

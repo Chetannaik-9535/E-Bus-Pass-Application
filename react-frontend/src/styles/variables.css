@@ -1,0 +1,93 @@
+/* ============================================================================
+   CSS VARIABLES — MODERN INDIAN PUBLIC BUS TRANSIT DESIGN SYSTEM
+   ============================================================================
+   Primary Brand Color: Deep Navy Indigo (#0F294A)
+   Primary CTA / Accent: Vibrant Saffron Orange (#F97316 -> hover #EA580C)
+   Concession / Eco Badges: Emerald Teal (#0D9488)
+   Light Background: Soft Cool Slate (#F8FAFC) with crisp white cards (#FFFFFF)
+   ============================================================================ */
+
+:root {
+  /* Indian Transit Palette */
+  --brand-navy: #0F294A;
+  --brand-navy-deep: #091B33;
+  --brand-primary: #F97316;          /* Vibrant Saffron Orange CTA */
+  --brand-primary-hover: #EA580C;    /* Deeper Saffron Orange on hover */
+  --brand-primary-soft: rgba(249, 115, 22, 0.12);
+  --brand-secondary: #0D9488;        /* Emerald Teal for concessions & eco badges */
+  --brand-secondary-soft: rgba(13, 148, 136, 0.12);
+  --brand-accent: #0D9488;
+  --brand-warning: #F59E0B;
+  --brand-danger: #EF4444;
+
+  /* Light Mode Surfaces & Backgrounds */
+  --bg-page: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-surface-muted: #F1F5F9;
+  --bg-navbar: rgba(255, 255, 255, 0.92);
+  --bg-hero-overlay: linear-gradient(
+    125deg,
+    rgba(15, 41, 74, 0.92) 0%,
+    rgba(15, 41, 74, 0.80) 55%,
+    rgba(13, 148, 136, 0.68) 100%
+  );
+
+  /* Light Mode Text Colors */
+  --text-primary: #0F294A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --text-inverse: #FFFFFF;
+
+  /* Light Mode Borders & Shadows (8px spacing + crisp 1px borders) */
+  --border-color: #E2E8F0;
+  --border-strong: #CBD5E1;
+  --shadow-sm: 0 1px 3px rgba(15, 41, 74, 0.06), 0 1px 2px rgba(15, 41, 74, 0.04);
+  --shadow-md: 0 10px 24px -4px rgba(15, 41, 74, 0.09), 0 4px 10px -2px rgba(15, 41, 74, 0.05);
+  --shadow-lg: 0 20px 40px -8px rgba(15, 41, 74, 0.14), 0 8px 16px -4px rgba(15, 41, 74, 0.06);
+
+  /* Shared Layout Tokens */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 9999px;
+  --navbar-height: 76px;
+  --transition-fast: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-smooth: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ----------------------------------------------------------------------------
+   DARK MODE OVERRIDES
+   Applied automatically when <html data-theme="dark"> is set by ThemeContext.
+   ---------------------------------------------------------------------------- */
+[data-theme="dark"] {
+  --brand-navy: #1E3A5F;
+  --brand-navy-deep: #091526;
+  --brand-primary: #FB923C;
+  --brand-primary-hover: #F97316;
+  --brand-primary-soft: rgba(251, 146, 60, 0.16);
+  --brand-secondary: #2DD4BF;
+  --brand-secondary-soft: rgba(45, 212, 191, 0.15);
+  --brand-accent: #2DD4BF;
+
+  --bg-page: #070F1C;
+  --bg-surface: #0F1C2E;
+  --bg-surface-muted: #16263D;
+  --bg-navbar: rgba(15, 28, 46, 0.92);
+  --bg-hero-overlay: linear-gradient(
+    125deg,
+    rgba(6, 15, 29, 0.95) 0%,
+    rgba(15, 41, 74, 0.86) 58%,
+    rgba(13, 148, 136, 0.65) 100%
+  );
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+  --text-inverse: #FFFFFF;
+
+  --border-color: #1E3350;
+  --border-strong: #314C70;
+  --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 22px 46px rgba(0, 0, 0, 0.6);
+}
